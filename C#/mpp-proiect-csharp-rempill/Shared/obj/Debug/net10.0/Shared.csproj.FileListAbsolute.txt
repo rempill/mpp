@@ -1,0 +1,13 @@
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\bin\Debug\net10.0\Shared.deps.json
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\bin\Debug\net10.0\Shared.dll
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\bin\Debug\net10.0\Shared.pdb
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.csproj.AssemblyReference.cache
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.AssemblyInfoInputs.cache
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.AssemblyInfo.cs
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.sourcelink.json
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.dll
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\refint\Shared.dll
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\Shared.pdb
+C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Shared\obj\Debug\net10.0\ref\Shared.dll

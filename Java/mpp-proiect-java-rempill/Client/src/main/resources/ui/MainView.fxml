@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="ui.MainController">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Zboruri disponibile" />
+            <Button text="Refresh" onAction="#handleRefresh" />
+            <Button text="Logout" onAction="#handleLogout" />
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="10">
+            <TableView fx:id="flightsTable">
+                <columns>
+                    <TableColumn text="Destinație" fx:id="destinationColumn" />
+                    <TableColumn text="Data/Ora plecare" fx:id="departureColumn" />
+                    <TableColumn text="Aeroport" fx:id="airportColumn" />
+                    <TableColumn text="Locuri disponibile" fx:id="seatsColumn" />
+                </columns>
+            </TableView>
+            <TableView fx:id="ticketsTable">
+                <columns>
+                    <TableColumn text="ID" fx:id="ticketIdColumn" />
+                    <TableColumn text="Zbor" fx:id="ticketFlightColumn" />
+                    <TableColumn text="Turiști" fx:id="ticketTouristsColumn" />
+                    <TableColumn text="Angajat" fx:id="ticketEmployeeColumn" />
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Căutare zbor:" />
+            <TextField fx:id="searchDestinationField" promptText="Destinație" />
+            <DatePicker fx:id="searchDatePicker" />
+            <Button text="Cumpără bilet" onAction="#handleBuyTicket" />
+            <Button text="Modifică bilet" onAction="#handleModifyTicket" />
+        </HBox>
+    </bottom>
+</BorderPane>

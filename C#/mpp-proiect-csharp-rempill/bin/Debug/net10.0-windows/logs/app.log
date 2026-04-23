@@ -1,0 +1,206 @@
+2026-03-29 21:48:04,616 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-29 21:48:04,630 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-29 21:48:04,631 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-29 21:48:04,631 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-03-29 21:49:13,576 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-29 21:49:13,590 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-29 21:49:13,590 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-29 21:49:13,591 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-03-29 21:50:12,932 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-29 21:50:12,951 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-29 21:50:12,951 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-29 21:50:12,952 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-03-29 21:50:21,717 [2] INFO EmployeeRepo - Entering FindByUsername with username=johnny
+2026-03-29 21:50:21,770 [2] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-03-29 21:50:26,279 [2] INFO EmployeeRepo - Entering FindByUsername with username=johnny
+2026-03-29 21:50:26,279 [2] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-03-29 21:50:27,176 [2] INFO EmployeeRepo - Entering FindByUsername with username=johnny
+2026-03-29 21:50:27,176 [2] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-03-29 21:50:36,418 [2] INFO EmployeeRepo - Entering FindByUsername with username=john_doe
+2026-03-29 21:50:36,418 [2] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-03-29 21:50:44,467 [2] INFO EmployeeRepo - Entering FindByUsername with username=john_doe
+2026-03-29 21:50:44,467 [2] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-03-29 21:51:06,337 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-03-29 21:51:06,342 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-03-29 21:51:06,409 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:51:06,420 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:51:09,763 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:51:09,764 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:51:10,334 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:51:10,335 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:51:41,224 [2] INFO TicketRepo - Entering UpdateTourists with ticketId=1001
+2026-03-29 21:51:41,232 [2] INFO TicketRepo - Exiting UpdateTourists with value True
+2026-03-29 21:51:48,222 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:51:48,222 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:52:02,558 [2] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=101 amount=2
+2026-03-29 21:52:02,564 [2] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-03-29 21:52:02,565 [2] INFO TicketRepo - Entering Save with ticketId=0
+2026-03-29 21:52:02,569 [2] INFO TicketRepo - Exiting Save with value mpp_proiect_csharp_rempill.domain.Ticket
+2026-03-29 21:52:02,570 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:52:02,570 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:07,382 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-29 21:55:07,397 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-29 21:55:07,397 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-29 21:55:07,398 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-03-29 21:55:11,710 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-03-29 21:55:11,752 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-03-29 21:55:11,784 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:11,789 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:32,504 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:32,505 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:32,720 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:32,720 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:32,859 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:32,859 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:32,955 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:32,955 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:33,036 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:33,037 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:35,485 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:35,486 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:35,875 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-29 21:55:35,875 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-29 21:55:49,706 [2] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-03-29 21:55:49,706 [2] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-02 12:09:07,025 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:09:07,056 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:09:07,056 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:09:07,057 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:09:23,268 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:09:23,373 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:09:23,445 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:23,455 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:33,187 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:33,188 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:34,022 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:34,022 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:58,063 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:58,064 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:58,300 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:58,301 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:58,458 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:58,458 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:58,529 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:58,530 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:09:58,613 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:09:58,614 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:10:12,409 [2] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-04-02 12:10:12,409 [2] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-02 12:10:12,413 [2] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-04-02 12:10:12,413 [2] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-02 12:12:42,990 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:12:43,013 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:12:43,014 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:12:43,015 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:12:50,921 [2] INFO EmployeeRepo - Entering FindByUsername with username=sdsd
+2026-04-02 12:12:50,982 [2] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-04-02 12:13:04,293 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:13:04,303 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:13:04,367 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:04,377 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:09,311 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:09,312 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:09,514 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:09,514 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:09,637 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:09,638 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:09,716 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:09,717 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:09,780 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:09,781 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:14,813 [2] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-04-02 12:13:14,814 [2] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-02 12:13:14,815 [2] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-04-02 12:13:14,816 [2] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-02 12:13:18,930 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:18,931 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:18,932 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:13:18,932 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:13:28,921 [2] INFO TicketRepo - Entering UpdateTourists with ticketId=1001
+2026-04-02 12:13:28,959 [2] INFO TicketRepo - Exiting UpdateTourists with value True
+2026-04-02 12:14:07,075 [2] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=104 amount=2
+2026-04-02 12:14:07,110 [2] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-02 12:14:07,112 [2] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-02 12:14:07,116 [2] ERROR TicketRepo - SQLite error in Save
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'UNIQUE constraint failed: tickets.id'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteNonQuery()
+   at mpp_proiect_csharp_rempill.repo.TicketRepo.Save(Ticket ticket) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\repo\TicketRepo.cs:line 104
+2026-04-02 12:14:45,556 [2] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=104 amount=2
+2026-04-02 12:14:45,591 [2] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-02 12:14:45,591 [2] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-02 12:14:45,592 [2] ERROR TicketRepo - SQLite error in Save
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'UNIQUE constraint failed: tickets.id'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteNonQuery()
+   at mpp_proiect_csharp_rempill.repo.TicketRepo.Save(Ticket ticket) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\repo\TicketRepo.cs:line 104
+2026-04-02 12:17:36,101 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:17:36,122 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:17:36,122 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:17:36,123 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:17:45,084 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:17:45,154 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:17:45,205 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:17:45,214 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:17:59,248 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:17:59,249 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:18:18,753 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:18:18,754 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:18:19,378 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:18:19,379 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:18:27,717 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:18:27,745 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:18:27,746 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:18:27,751 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:18:33,497 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:18:33,567 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:18:33,637 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:18:33,647 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:18:40,418 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:18:40,419 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:18:53,823 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:18:53,844 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:18:53,844 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:18:53,845 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:18:59,201 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:18:59,267 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:18:59,325 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:18:59,334 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:19:05,084 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:19:05,084 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:19:05,664 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:19:05,665 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:19:41,688 [2] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=104 amount=2
+2026-04-02 12:19:41,726 [2] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-02 12:19:41,727 [2] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-02 12:19:41,734 [2] INFO TicketRepo - Exiting Save with value mpp_proiect_csharp_rempill.domain.Ticket
+2026-04-02 12:19:41,737 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:19:41,738 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:22:34,894 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:22:34,921 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:22:34,921 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:22:34,922 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:22:41,322 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:22:41,390 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:22:41,451 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:22:41,462 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:30:17,555 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-02 12:30:17,578 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-02 12:30:17,579 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-02 12:30:17,580 [2] INFO mpp_project_csharp_rempill.App - Startup ready.
+2026-04-02 12:30:32,075 [2] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-02 12:30:32,138 [2] INFO EmployeeRepo - Exiting FindByUsername with value mpp_proiect_csharp_rempill.domain.Employee
+2026-04-02 12:30:32,184 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:30:32,192 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-02 12:30:43,046 [2] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=104 amount=2
+2026-04-02 12:30:43,085 [2] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-02 12:30:43,087 [2] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-02 12:30:43,094 [2] INFO TicketRepo - Exiting Save with value mpp_proiect_csharp_rempill.domain.Ticket
+2026-04-02 12:30:43,103 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-02 12:30:43,104 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3

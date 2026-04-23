@@ -1,0 +1,337 @@
+2026-04-22 23:48:56,858 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-22 23:48:56,864 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-22 23:48:56,865 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-22 23:48:56,876 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-22 23:49:23,190 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:56338
+2026-04-22 23:49:23,256 [10] INFO Server.service.TravelAgencyService - Login attempt for wdwd
+2026-04-22 23:49:23,259 [10] INFO EmployeeRepo - Entering FindByUsername with username=wdwd
+2026-04-22 23:49:23,286 [10] ERROR EmployeeRepo - SQLite error in FindByUsername
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 14: 'unable to open database file'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteConnectionInternal..ctor(SqliteConnectionStringBuilder connectionOptions, SqliteConnectionPool pool)
+   at Microsoft.Data.Sqlite.SqliteConnectionPool.GetConnection()
+   at Microsoft.Data.Sqlite.SqliteConnectionFactory.GetConnection(SqliteConnection outerConnection)
+   at Microsoft.Data.Sqlite.SqliteConnection.Open()
+   at Server.utils.DBUtils.GetConnection(IDictionary`2 props) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\utils\DBUtils.cs:line 15
+   at Server.persistence.EmployeeRepo.FindByUsername(String username) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\persistence\EmployeeRepo.cs:line 25
+2026-04-22 23:49:23,297 [10] ERROR Server.networking.TravelAgencyClientWorker - Error handling request
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 14: 'unable to open database file'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteConnectionInternal..ctor(SqliteConnectionStringBuilder connectionOptions, SqliteConnectionPool pool)
+   at Microsoft.Data.Sqlite.SqliteConnectionPool.GetConnection()
+   at Microsoft.Data.Sqlite.SqliteConnectionFactory.GetConnection(SqliteConnection outerConnection)
+   at Microsoft.Data.Sqlite.SqliteConnection.Open()
+   at Server.utils.DBUtils.GetConnection(IDictionary`2 props) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\utils\DBUtils.cs:line 15
+   at Server.persistence.EmployeeRepo.FindByUsername(String username) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\persistence\EmployeeRepo.cs:line 25
+   at Server.service.TravelAgencyService.Login(String username, String password, IFlightObserver observer) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\service\TravelAgencyService.cs:line 29
+   at Server.networking.TravelAgencyClientWorker.HandleLogin(LoginDTO dto) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 93
+   at Server.networking.TravelAgencyClientWorker.HandleRequest(Request request) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 72
+2026-04-22 23:49:29,419 [10] ERROR Server.networking.TravelAgencyClientWorker - Worker loop error
+System.IO.IOException: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+ ---> System.Net.Sockets.SocketException (10054): An existing connection was forcibly closed by the remote host.
+   at System.Net.Sockets.Socket.Receive(Byte[] buffer, Int32 offset, Int32 size, SocketFlags socketFlags)
+   at System.Net.Sockets.NetworkStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.NetworkStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   at System.IO.StreamReader.ReadBuffer()
+   at System.IO.StreamReader.ReadLine()
+   at Server.networking.TravelAgencyClientWorker.Run() in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 46
+2026-04-22 23:50:31,387 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:56389
+2026-04-22 23:50:31,397 [3] INFO Server.service.TravelAgencyService - Login attempt for invalid
+2026-04-22 23:50:31,397 [3] INFO EmployeeRepo - Entering FindByUsername with username=invalid
+2026-04-22 23:50:31,398 [3] ERROR EmployeeRepo - SQLite error in FindByUsername
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 14: 'unable to open database file'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteConnectionInternal..ctor(SqliteConnectionStringBuilder connectionOptions, SqliteConnectionPool pool)
+   at Microsoft.Data.Sqlite.SqliteConnectionPool.GetConnection()
+   at Microsoft.Data.Sqlite.SqliteConnectionFactory.GetConnection(SqliteConnection outerConnection)
+   at Microsoft.Data.Sqlite.SqliteConnection.Open()
+   at Server.utils.DBUtils.GetConnection(IDictionary`2 props) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\utils\DBUtils.cs:line 15
+   at Server.persistence.EmployeeRepo.FindByUsername(String username) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\persistence\EmployeeRepo.cs:line 25
+2026-04-22 23:50:31,398 [3] ERROR Server.networking.TravelAgencyClientWorker - Error handling request
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 14: 'unable to open database file'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteConnectionInternal..ctor(SqliteConnectionStringBuilder connectionOptions, SqliteConnectionPool pool)
+   at Microsoft.Data.Sqlite.SqliteConnectionPool.GetConnection()
+   at Microsoft.Data.Sqlite.SqliteConnectionFactory.GetConnection(SqliteConnection outerConnection)
+   at Microsoft.Data.Sqlite.SqliteConnection.Open()
+   at Server.utils.DBUtils.GetConnection(IDictionary`2 props) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\utils\DBUtils.cs:line 15
+   at Server.persistence.EmployeeRepo.FindByUsername(String username) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\persistence\EmployeeRepo.cs:line 25
+   at Server.service.TravelAgencyService.Login(String username, String password, IFlightObserver observer) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\service\TravelAgencyService.cs:line 29
+   at Server.networking.TravelAgencyClientWorker.HandleLogin(LoginDTO dto) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 93
+   at Server.networking.TravelAgencyClientWorker.HandleRequest(Request request) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 72
+2026-04-22 23:53:30,865 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-22 23:53:30,872 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-22 23:53:30,872 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-22 23:53:30,882 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-22 23:53:36,261 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:63149
+2026-04-22 23:53:36,291 [6] INFO Server.service.TravelAgencyService - Login attempt for invalid
+2026-04-22 23:53:36,292 [6] INFO EmployeeRepo - Entering FindByUsername with username=invalid
+2026-04-22 23:53:36,319 [6] INFO EmployeeRepo - Exiting FindByUsername with value 
+2026-04-22 23:53:36,319 [6] WARN Server.service.TravelAgencyService - Login failed for invalid ( invalid credentials )
+2026-04-23 00:09:10,145 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-23 00:09:10,155 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-23 00:09:10,156 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-23 00:09:10,168 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-23 00:09:27,590 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50294
+2026-04-23 00:09:27,667 [5] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:09:27,670 [5] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:09:27,701 [5] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:09:27,704 [5] INFO Server.service.TravelAgencyService - Login successful for mihai
+2026-04-23 00:09:27,738 [5] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:09:27,738 [5] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:09:27,745 [5] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:09:27,771 [5] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 2
+2026-04-23 00:09:46,232 [5] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:09:46,232 [5] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:09:46,233 [5] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:09:47,035 [5] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:09:47,036 [5] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:09:47,036 [5] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:09:50,828 [5] INFO Server.service.TravelAgencyService - Logout for Server.networking.TravelAgencyClientWorker
+2026-04-23 00:09:54,821 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50309
+2026-04-23 00:09:54,822 [5] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:09:54,822 [5] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:09:54,823 [5] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:09:54,823 [5] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:09:59,728 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50313
+2026-04-23 00:09:59,729 [13] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:09:59,729 [13] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:09:59,729 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:09:59,729 [13] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:09:59,731 [13] ERROR Server.networking.TravelAgencyClientWorker - Worker loop error
+System.IO.IOException: Unable to read data from the transport connection: An established connection was aborted by the software in your host machine..
+ ---> System.Net.Sockets.SocketException (10053): An established connection was aborted by the software in your host machine.
+   at System.Net.Sockets.Socket.Receive(Byte[] buffer, Int32 offset, Int32 size, SocketFlags socketFlags)
+   at System.Net.Sockets.NetworkStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.NetworkStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   at System.IO.StreamReader.ReadBuffer()
+   at System.IO.StreamReader.ReadLine()
+   at Server.networking.TravelAgencyClientWorker.Run() in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 46
+2026-04-23 00:10:03,393 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50315
+2026-04-23 00:10:03,394 [13] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:10:03,394 [13] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:10:03,394 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:10:03,395 [13] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:10:04,835 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50318
+2026-04-23 00:10:04,835 [13] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:10:04,836 [13] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:10:04,836 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:10:04,836 [13] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:10:07,361 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50320
+2026-04-23 00:10:07,361 [13] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:10:07,361 [13] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:10:07,362 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:10:07,362 [13] INFO Server.service.TravelAgencyService - Login successful for mihai
+2026-04-23 00:10:07,362 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:10:07,363 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:10:07,363 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:10:07,363 [13] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 2
+2026-04-23 00:14:34,536 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-23 00:14:34,546 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-23 00:14:34,547 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-23 00:14:34,559 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-23 00:14:46,302 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:54420
+2026-04-23 00:14:46,377 [5] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:14:46,378 [5] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:14:46,407 [5] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:14:46,410 [5] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:14:51,507 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:54423
+2026-04-23 00:14:51,508 [5] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:14:51,508 [5] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:14:51,509 [5] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:14:51,509 [5] INFO Server.service.TravelAgencyService - Login successful for mihai
+2026-04-23 00:14:51,522 [5] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:14:51,523 [5] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:14:51,527 [5] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:14:55,355 [5] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 2
+2026-04-23 00:16:25,033 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-23 00:16:25,043 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-23 00:16:25,043 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-23 00:16:25,055 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-23 00:16:35,928 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:54505
+2026-04-23 00:16:36,005 [5] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:16:36,007 [5] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:16:36,039 [5] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:16:36,042 [5] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:16:40,000 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:54509
+2026-04-23 00:16:40,000 [5] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:16:40,000 [5] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:16:40,001 [5] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:16:40,001 [5] INFO Server.service.TravelAgencyService - Login successful for mihai
+2026-04-23 00:16:40,015 [5] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:16:40,015 [5] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:16:40,021 [5] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:16:40,045 [5] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 2
+2026-04-23 00:19:03,679 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-23 00:19:03,689 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-23 00:19:03,689 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-23 00:19:03,701 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-23 00:20:01,997 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50575
+2026-04-23 00:20:02,085 [12] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:20:02,087 [12] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:20:02,120 [12] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:20:02,124 [12] WARN Server.service.TravelAgencyService - Login failed for mihai ( invalid credentials )
+2026-04-23 00:20:04,464 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50578
+2026-04-23 00:20:04,464 [12] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 00:20:04,464 [12] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 00:20:04,465 [12] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:20:04,465 [12] INFO Server.service.TravelAgencyService - Login successful for mihai
+2026-04-23 00:20:04,479 [12] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:04,479 [12] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:04,484 [12] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:04,510 [12] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 2
+2026-04-23 00:20:07,780 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50582
+2026-04-23 00:20:07,815 [13] INFO Server.service.TravelAgencyService - Login attempt for ana
+2026-04-23 00:20:07,815 [13] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-23 00:20:07,816 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:20:07,816 [13] WARN Server.service.TravelAgencyService - Login failed for ana ( invalid credentials )
+2026-04-23 00:20:08,525 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50584
+2026-04-23 00:20:08,525 [13] INFO Server.service.TravelAgencyService - Login attempt for ana
+2026-04-23 00:20:08,525 [13] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-23 00:20:08,525 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 00:20:08,525 [13] INFO Server.service.TravelAgencyService - Login successful for ana
+2026-04-23 00:20:08,532 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:08,533 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:08,533 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:08,545 [13] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 1
+2026-04-23 00:20:23,910 [13] INFO Server.service.TravelAgencyService - Updating tourists for ticket 1001
+2026-04-23 00:20:23,910 [13] WARN Server.service.TravelAgencyService - Update failed: Count mismatch ( Expected 2 seats, got 1 )
+2026-04-23 00:20:23,911 [13] ERROR Server.networking.TravelAgencyClientWorker - Error handling request
+Shared.utils.ValidException: Exactly 2 tourist names must be provided.
+   at Server.service.TravelAgencyService.UpdateTourists(Ticket ticket, List`1 newTourists) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\service\TravelAgencyService.cs:line 98
+   at Server.networking.TravelAgencyClientWorker.HandleUpdateTourists(UpdateTouristsDTO dto) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 129
+   at Server.networking.TravelAgencyClientWorker.HandleRequest(Request request) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 78
+2026-04-23 00:20:32,042 [13] INFO Server.service.TravelAgencyService - Updating tourists for ticket 1001
+2026-04-23 00:20:32,043 [13] INFO TicketRepo - Entering UpdateTourists with ticketId=1001
+2026-04-23 00:20:32,048 [13] INFO TicketRepo - Exiting UpdateTourists with value True
+2026-04-23 00:20:32,048 [13] INFO Server.service.TravelAgencyService - Ticket 1001 updated successfully
+2026-04-23 00:20:32,051 [13] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 1
+2026-04-23 00:20:38,980 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:38,980 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:38,980 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:39,203 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:39,203 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:39,204 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:39,395 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:39,395 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:39,396 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:39,503 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:39,503 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:39,504 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:39,587 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:39,587 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:39,588 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:51,323 [13] INFO Server.service.TravelAgencyService - Searching flights for destination: Paris, departureDate: 20.03.2026 00:00:00
+2026-04-23 00:20:51,323 [13] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-04-23 00:20:51,324 [13] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-23 00:20:54,055 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:54,056 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:54,056 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:20:54,058 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:20:54,058 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:20:54,059 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:21:15,548 [12] INFO Server.service.TravelAgencyService - Purchase ticket attempt for flight 101 by mihai
+2026-04-23 00:21:15,549 [12] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=101 amount=1
+2026-04-23 00:21:15,554 [12] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-23 00:21:15,555 [12] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-23 00:21:15,558 [12] INFO TicketRepo - Exiting Save with value Shared.domain.Ticket
+2026-04-23 00:21:15,559 [12] INFO Server.service.TravelAgencyService - Ticket purchased successfully for flight 101
+2026-04-23 00:21:15,559 [12] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 00:21:15,559 [12] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 00:21:15,559 [12] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 00:21:18,076 [12] INFO Server.service.TravelAgencyService - Logout for Server.networking.TravelAgencyClientWorker
+2026-04-23 00:21:19,628 [13] INFO Server.service.TravelAgencyService - Logout for Server.networking.TravelAgencyClientWorker
+2026-04-23 12:25:19,956 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-04-23 12:25:19,972 [2] INFO FlightRepo - Creating FlightRepo
+2026-04-23 12:25:19,973 [2] INFO TicketRepo - Creating TicketRepo
+2026-04-23 12:25:19,993 [2] INFO Server.networking.TravelAgencyConcurrentServer - Server started on 127.0.0.1:55555...
+2026-04-23 12:25:51,541 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50085
+2026-04-23 12:25:51,754 [12] INFO Server.service.TravelAgencyService - Login attempt for ana
+2026-04-23 12:25:51,766 [12] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-23 12:25:51,838 [12] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 12:25:51,844 [12] WARN Server.service.TravelAgencyService - Login failed for ana ( invalid credentials )
+2026-04-23 12:25:58,647 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50089
+2026-04-23 12:25:58,649 [12] INFO Server.service.TravelAgencyService - Login attempt for ana
+2026-04-23 12:25:58,649 [12] INFO EmployeeRepo - Entering FindByUsername with username=ana
+2026-04-23 12:25:58,650 [12] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 12:25:58,679 [12] INFO Server.service.TravelAgencyService - Login successful for ana
+2026-04-23 12:25:58,706 [12] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:25:58,707 [12] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:25:58,719 [12] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:25:58,774 [12] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 1
+2026-04-23 12:26:02,359 [2] INFO Server.networking.TravelAgencyConcurrentServer - Client connected: 127.0.0.1:50091
+2026-04-23 12:26:02,438 [13] INFO Server.service.TravelAgencyService - Login attempt for mihai
+2026-04-23 12:26:02,439 [13] INFO EmployeeRepo - Entering FindByUsername with username=mihai
+2026-04-23 12:26:02,440 [13] INFO EmployeeRepo - Exiting FindByUsername with value Shared.domain.Employee
+2026-04-23 12:26:02,440 [13] INFO Server.service.TravelAgencyService - Login successful for mihai
+2026-04-23 12:26:02,473 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:26:02,473 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:26:02,474 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:26:02,501 [13] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 2
+2026-04-23 12:26:26,004 [12] INFO Server.service.TravelAgencyService - Updating tourists for ticket 1001
+2026-04-23 12:26:26,005 [12] WARN Server.service.TravelAgencyService - Update failed: Count mismatch ( Expected 2 seats, got 1 )
+2026-04-23 12:26:26,006 [12] ERROR Server.networking.TravelAgencyClientWorker - Error handling request
+Shared.utils.ValidException: Exactly 2 tourist names must be provided.
+   at Server.service.TravelAgencyService.UpdateTourists(Ticket ticket, List`1 newTourists) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\service\TravelAgencyService.cs:line 98
+   at Server.networking.TravelAgencyClientWorker.HandleUpdateTourists(UpdateTouristsDTO dto) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 129
+   at Server.networking.TravelAgencyClientWorker.HandleRequest(Request request) in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 78
+2026-04-23 12:26:41,555 [12] INFO Server.service.TravelAgencyService - Updating tourists for ticket 1001
+2026-04-23 12:26:41,557 [12] INFO TicketRepo - Entering UpdateTourists with ticketId=1001
+2026-04-23 12:26:41,596 [12] INFO TicketRepo - Exiting UpdateTourists with value True
+2026-04-23 12:26:41,596 [12] INFO Server.service.TravelAgencyService - Ticket 1001 updated successfully
+2026-04-23 12:26:41,603 [12] INFO Server.service.TravelAgencyService - Fetching tickets for employee ID: 1
+2026-04-23 12:26:47,193 [12] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:26:47,194 [12] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:26:47,195 [12] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:26:48,264 [12] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:26:48,264 [12] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:26:48,265 [12] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:26:56,554 [12] INFO Server.service.TravelAgencyService - Purchase ticket attempt for flight 101 by ana
+2026-04-23 12:26:56,556 [12] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=101 amount=1
+2026-04-23 12:26:56,592 [12] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-23 12:26:56,593 [12] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-23 12:26:56,601 [12] INFO TicketRepo - Exiting Save with value Shared.domain.Ticket
+2026-04-23 12:26:56,601 [12] INFO Server.service.TravelAgencyService - Ticket purchased successfully for flight 101
+2026-04-23 12:26:56,602 [12] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:26:56,603 [12] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:26:56,603 [12] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:11,972 [13] INFO Server.service.TravelAgencyService - Purchase ticket attempt for flight 101 by mihai
+2026-04-23 12:27:11,973 [13] INFO FlightRepo - Entering DecreaseAvailableSeats flightId=101 amount=2
+2026-04-23 12:27:12,009 [13] INFO FlightRepo - Exiting DecreaseAvailableSeats with value True
+2026-04-23 12:27:12,009 [13] INFO TicketRepo - Entering Save with ticketId=0
+2026-04-23 12:27:12,017 [13] INFO TicketRepo - Exiting Save with value Shared.domain.Ticket
+2026-04-23 12:27:12,017 [13] INFO Server.service.TravelAgencyService - Ticket purchased successfully for flight 101
+2026-04-23 12:27:12,017 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:27:12,017 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:27:12,018 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:23,269 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:27:23,270 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:27:23,270 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:23,476 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:27:23,477 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:27:23,477 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:23,624 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:27:23,625 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:27:23,626 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:23,697 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:27:23,698 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:27:23,698 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:23,789 [13] INFO Server.service.TravelAgencyService - Fetching all flights with available seats
+2026-04-23 12:27:23,790 [13] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-04-23 12:27:23,790 [13] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-04-23 12:27:30,023 [13] INFO Server.service.TravelAgencyService - Searching flights for destination: Paris, departureDate: 20.03.2026 00:00:00
+2026-04-23 12:27:30,024 [13] INFO FlightRepo - Entering FindByDestinationAndDate destination=Paris date=03/20/2026 00:00:00
+2026-04-23 12:27:30,025 [13] INFO FlightRepo - Exiting FindByDestinationAndDate with count=1
+2026-04-23 12:27:34,611 [13] ERROR Server.networking.TravelAgencyClientWorker - Worker loop error
+System.IO.IOException: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+ ---> System.Net.Sockets.SocketException (10054): An existing connection was forcibly closed by the remote host.
+   at System.Net.Sockets.Socket.Receive(Byte[] buffer, Int32 offset, Int32 size, SocketFlags socketFlags)
+   at System.Net.Sockets.NetworkStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.NetworkStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   at System.IO.StreamReader.ReadBuffer()
+   at System.IO.StreamReader.ReadLine()
+   at Server.networking.TravelAgencyClientWorker.Run() in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\Server\networking\TravelAgencyClientWorker.cs:line 46
+2026-04-23 12:27:36,464 [12] INFO Server.service.TravelAgencyService - Logout for Server.networking.TravelAgencyClientWorker

@@ -1,0 +1,9 @@
+﻿{
+  "Networking": {
+    "Host": "127.0.0.1",
+    "Port": 55555
+  },
+  "Database": {
+    "ConnectionString": "Data Source=db/travelAgency.db"
+  }
+}

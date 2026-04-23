@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/C#" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/C#/mpp-proiect-csharp-rempill" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Java" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Java/mpp-proiect-java-rempill" vcs="Git" />
+  </component>
+</project>

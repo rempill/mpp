@@ -1,0 +1,26 @@
+﻿<Window x:Class="Client.ui.TicketDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ticket Dialog" Height="200" Width="350">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Label x:Name="SeatsLabel" Content="Număr locuri:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" />
+        <TextBox x:Name="SeatsBox" Grid.Row="0" Grid.Column="1" Width="200" Margin="5" />
+        <Label Content="Turiști:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" />
+        <TextBox x:Name="TouristsBox" Grid.Row="1" Grid.Column="1" Width="200" Margin="5" />
+        <StackPanel Orientation="Horizontal" Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                    HorizontalAlignment="Center" Margin="0,10,0,0">
+            <Button Content="OK" Width="60" Margin="5,0" Click="OkButton_Click" />
+            <Button Content="Anulează" Width="80" Margin="5,0" Click="CancelButton_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,88 @@
+2026-03-17 15:33:45,684 [2] INFO Program - Startup ready.
+2026-03-17 16:19:21,804 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-17 16:19:21,820 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-17 16:19:21,821 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-17 16:19:21,823 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-17 16:19:21,862 [2] ERROR FlightRepo - SQLite error in FindAllWithAvailableSeats
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: flights'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at mpp_proiect_csharp_rempill.repo.FlightRepo.FindAllWithAvailableSeats() in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\repo\FlightRepo.cs:line 33
+2026-03-17 16:21:34,467 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-17 16:21:34,475 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-17 16:21:34,476 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-17 16:21:34,478 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-17 16:21:34,510 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-17 16:21:34,512 [2] INFO Program - Startup ready.
+2026-03-17 16:29:00,789 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-17 16:29:00,795 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-17 16:29:00,796 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-17 16:29:00,797 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-17 16:29:00,825 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-17 16:29:00,827 [2] INFO Program - Startup ready.
+2026-03-17 16:29:28,669 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-17 16:29:28,681 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-17 16:29:28,682 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-17 16:29:28,683 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-17 16:29:28,728 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-17 16:29:28,732 [2] INFO Program - Startup ready.
+2026-03-19 12:09:55,782 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:09:55,822 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:09:55,822 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:09:55,826 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:09:55,892 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-19 12:09:55,896 [2] INFO Program - Startup ready.
+2026-03-19 12:31:28,193 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:31:28,207 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:31:28,208 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:31:28,210 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:31:28,340 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-19 12:31:28,344 [2] INFO Program - Startup ready.
+2026-03-19 12:34:38,977 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:34:38,994 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:34:38,995 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:34:38,998 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:34:39,043 [2] ERROR FlightRepo - SQLite error in FindAllWithAvailableSeats
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: flights'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at mpp_proiect_csharp_rempill.repo.FlightRepo.FindAllWithAvailableSeats() in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\repo\FlightRepo.cs:line 33
+2026-03-19 12:35:55,835 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:35:55,853 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:35:55,854 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:35:55,856 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:35:55,902 [2] ERROR FlightRepo - SQLite error in FindAllWithAvailableSeats
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: flights'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at mpp_proiect_csharp_rempill.repo.FlightRepo.FindAllWithAvailableSeats() in C:\Users\Mihai\RiderProjects\mpp-proiect-csharp-rempill\repo\FlightRepo.cs:line 33
+2026-03-19 12:39:06,529 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:39:06,543 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:39:06,543 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:39:06,544 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:39:06,562 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-19 12:39:06,567 [2] INFO Program - Startup ready.
+2026-03-19 12:42:32,648 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:42:32,661 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:42:32,661 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:42:32,664 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:42:32,717 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-19 12:42:32,721 [2] INFO Program - Startup ready.
+2026-03-19 12:46:17,588 [2] INFO EmployeeRepo - Creating EmployeeRepo
+2026-03-19 12:46:17,604 [2] INFO FlightRepo - Creating FlightRepo
+2026-03-19 12:46:17,605 [2] INFO TicketRepo - Creating TicketRepo
+2026-03-19 12:46:17,608 [2] INFO FlightRepo - Entering FindAllWithAvailableSeats
+2026-03-19 12:46:17,729 [2] INFO FlightRepo - Exiting FindAllWithAvailableSeats with count=3
+2026-03-19 12:46:17,737 [2] INFO Program - Startup ready.

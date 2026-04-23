@@ -1,0 +1,144 @@
+2026-04-22 23:49:23,165 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-22 23:49:23,190 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-22 23:49:23,191 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-22 23:49:23,317 [5] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Error
+2026-04-22 23:49:23,317 [2] WARN Client.networking.TravelAgencyServicesProxy - Recieved error response: SQLite Error 14: 'unable to open database file'.
+2026-04-23 00:09:27,572 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:09:27,590 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:09:27,592 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:09:27,732 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthSuccess
+2026-04-23 00:09:27,737 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:09:27,756 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:09:27,767 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 00:09:27,775 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 00:09:46,232 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:09:46,233 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:09:47,035 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:09:47,036 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:09:50,824 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Logout
+2026-04-23 00:09:50,829 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Ok
+2026-04-23 00:09:50,829 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:09:54,821 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:09:54,821 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:09:54,821 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:09:54,822 [2] WARN Client.networking.TravelAgencyServicesProxy - Recieved error response: Connection closed by server.
+2026-04-23 00:09:54,823 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthFailed
+2026-04-23 00:09:59,728 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:09:59,728 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:09:59,728 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:09:59,728 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:10:03,393 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:10:03,393 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:10:03,393 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:10:03,395 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthFailed
+2026-04-23 00:10:03,395 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:10:04,835 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:10:04,835 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:10:04,835 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:10:04,836 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthFailed
+2026-04-23 00:10:04,836 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:10:07,360 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:10:07,361 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:10:07,361 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:10:07,362 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthSuccess
+2026-04-23 00:10:07,362 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:10:07,363 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:10:07,363 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 00:10:07,364 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 00:10:09,920 [8] ERROR Client.networking.TravelAgencyServicesProxy - Connection closed: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+2026-04-23 00:10:09,920 [12] ERROR Client.networking.TravelAgencyServicesProxy - Connection closed: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+2026-04-23 00:14:46,284 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:14:46,302 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:14:46,304 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:14:46,430 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthFailed
+2026-04-23 00:14:46,431 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:14:51,507 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:14:51,507 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:14:51,507 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:14:51,514 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthSuccess
+2026-04-23 00:14:51,521 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:14:51,538 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:14:55,350 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 00:14:55,360 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 00:15:02,151 [8] ERROR Client.networking.TravelAgencyServicesProxy - Connection closed: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+2026-04-23 00:16:35,910 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:16:35,928 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:16:35,929 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:16:36,068 [5] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthFailed
+2026-04-23 00:16:36,068 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:16:39,999 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:16:39,999 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:16:39,999 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:16:40,006 [5] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthSuccess
+2026-04-23 00:16:40,014 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:16:40,031 [5] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:16:40,041 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 00:16:40,049 [5] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 00:18:59,230 [5] ERROR Client.networking.TravelAgencyServicesProxy - Connection closed: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+2026-04-23 00:20:07,762 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:20:07,780 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:20:07,781 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:20:07,827 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthFailed
+2026-04-23 00:20:07,827 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 00:20:08,524 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 00:20:08,524 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 00:20:08,524 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 00:20:08,526 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthSuccess
+2026-04-23 00:20:08,532 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:08,533 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:08,542 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 00:20:08,546 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 00:20:23,900 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: UpdateTourists
+2026-04-23 00:20:23,922 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Error
+2026-04-23 00:20:23,922 [2] WARN Client.networking.TravelAgencyServicesProxy - Recieved error response: Exactly 2 tourist names must be provided.
+2026-04-23 00:20:32,041 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: UpdateTourists
+2026-04-23 00:20:32,049 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: TouristsUpdated
+2026-04-23 00:20:32,051 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 00:20:32,052 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 00:20:38,979 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:38,981 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:39,203 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:39,204 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:39,395 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:39,396 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:39,503 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:39,504 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:39,587 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:39,588 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:51,316 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: SearchFlights
+2026-04-23 00:20:51,325 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Ok
+2026-04-23 00:20:54,055 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:54,056 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:20:54,058 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 00:20:54,059 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 00:21:15,561 [8] INFO Client.networking.TravelAgencyServicesProxy - Recieved update notification from server
+2026-04-23 00:21:19,627 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Logout
+2026-04-23 00:21:19,628 [8] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Ok
+2026-04-23 00:21:19,628 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.
+2026-04-23 12:26:02,296 [2] INFO Client.networking.TravelAgencyServicesProxy - Initializing connection to server at 127.0.0.1:55555
+2026-04-23 12:26:02,359 [2] INFO Client.networking.TravelAgencyServicesProxy - Connection established
+2026-04-23 12:26:02,363 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Login
+2026-04-23 12:26:02,462 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: AuthSuccess
+2026-04-23 12:26:02,472 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 12:26:02,474 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 12:26:02,494 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetTicketsForEmployee
+2026-04-23 12:26:02,502 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: EmployeeTickets
+2026-04-23 12:26:56,606 [12] INFO Client.networking.TravelAgencyServicesProxy - Recieved update notification from server
+2026-04-23 12:27:11,956 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: BuyTicket
+2026-04-23 12:27:12,019 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: TicketBought
+2026-04-23 12:27:12,019 [12] INFO Client.networking.TravelAgencyServicesProxy - Recieved update notification from server
+2026-04-23 12:27:23,269 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 12:27:23,271 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 12:27:23,476 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 12:27:23,478 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 12:27:23,624 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 12:27:23,626 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 12:27:23,697 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 12:27:23,699 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 12:27:23,789 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: GetAllFlights
+2026-04-23 12:27:23,791 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Flights
+2026-04-23 12:27:30,011 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: SearchFlights
+2026-04-23 12:27:30,026 [12] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Ok
+2026-04-23 12:27:36,454 [2] DEBUG Client.networking.TravelAgencyServicesProxy - Sending request to server: Logout
+2026-04-23 12:27:36,465 [11] DEBUG Client.networking.TravelAgencyServicesProxy - Recieved response from server: Ok
+2026-04-23 12:27:36,465 [2] INFO Client.networking.TravelAgencyServicesProxy - Closing connection to server.

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "eh7Vji+t/Ps=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mihai\\RiderProjects\\mpp-proiect-csharp-rempill\\Shared\\Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mihai\\.nuget\\packages\\log4net\\3.0.3\\log4net.3.0.3.nupkg.sha512",
+    "C:\\Users\\Mihai\\.nuget\\packages\\system.configuration.configurationmanager\\4.5.0\\system.configuration.configurationmanager.4.5.0.nupkg.sha512",
+    "C:\\Users\\Mihai\\.nuget\\packages\\system.security.cryptography.protecteddata\\4.5.0\\system.security.cryptography.protecteddata.4.5.0.nupkg.sha512",
+    "C:\\Users\\Mihai\\.nuget\\packages\\system.security.permissions\\4.5.0\\system.security.permissions.4.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'log4net' 3.0.3 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-4f7c-pmjv-c25w",
+      "projectPath": "C:\\Users\\Mihai\\RiderProjects\\mpp-proiect-csharp-rempill\\Shared\\Shared.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Mihai\\RiderProjects\\mpp-proiect-csharp-rempill\\Shared\\Shared.csproj",
+      "libraryId": "log4net",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
